@@ -5,6 +5,20 @@ This project examines where urban heat might affect pedestrians in San Jose, Cal
 To run the code, please uncomment out and run the Google Earth Engine code in Google Earth Engine. Also, add all relevant files mentioned in the data section. Add these to a folder called "data". Then, in Jupyter Lab, select restart and run all cells. 
 
 
+Tif file will be created on Google Earth Engine:
+Landsat Collection 2 Land Surface Temperature
+U.S. Geological Survey. (n.d.). Landsat Collection 2 surface temperature. U.S. Department of the Interior. https://www.usgs.gov/landsat-missions/landsat-collection-2-surface-temperature
+
+Download this Data:
+City of San Jose. (2026d). Turning Movement Counts [Data set]. San José Open Data Portal. https://gisdata-csj.opendata.arcgis.com/datasets/CSJ::turning-movement-counts/about
+
+City of San Jose. (2026c). Sidewalk [Data set]. San José Open Data Portal. https://data.sanjoseca.gov/dataset/sidewalk
+
+City of San Jose. (2020). Street tree [Data set]. San José Open Data Portal. https://data.sanjoseca.gov/dataset/street-tree
+
+City of San Jose. (2026b). Public Street [Data set]. San José Open Data Portal. https://data.sanjoseca.gov/dataset/public-street
+
+
 #Google Earth Engine Code:
 
 # var point = ee.Geometry.Point([-121.86474187208884,37.335122690329236])
