@@ -2,7 +2,7 @@
 
 This project examines where urban heat might affect pedestrians in San Jose, California. 
 
-To run the code, please uncomment out and run the Google Earth Engine code in Google Earth Engine. Then, in Jupyter Lab, select restart and run all cells. 
+To run the code, please uncomment out and run the Google Earth Engine code in Google Earth Engine. Also, add all relevant files mentioned in the data section. Add these to a folder called "data". Then, in Jupyter Lab, select restart and run all cells. 
 
 
 #Google Earth Engine Code:
