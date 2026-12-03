@@ -9,7 +9,8 @@ Tif file will be created on Google Earth Engine:
 Landsat Collection 2 Land Surface Temperature
 U.S. Geological Survey. (n.d.). Landsat Collection 2 surface temperature. U.S. Department of the Interior. https://www.usgs.gov/landsat-missions/landsat-collection-2-surface-temperature
 
-Download this Data:
+**Download this Data and place under a folder called "data":**
+
 City of San Jose. (2026d). Turning Movement Counts [Data set]. San José Open Data Portal. https://gisdata-csj.opendata.arcgis.com/datasets/CSJ::turning-movement-counts/about
 
 City of San Jose. (2026c). Sidewalk [Data set]. San José Open Data Portal. https://data.sanjoseca.gov/dataset/sidewalk
